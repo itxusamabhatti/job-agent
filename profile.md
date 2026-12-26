@@ -1,11 +1,11 @@
-# My profile (sample: replace with your own)
+# My profile
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Usama Bin Muzammil
+- City: Lahore, Pakistan (looking for remote work)
+- Looking for: junior web developer or software developer jobs
+- Skills: HTML, CSS, JavaScript, Python, C++, Git, AI prompt engineering
+- Projects: Ghiza-o-Sehat (final year project, AI-assisted app for desi meal analysis)
+- Experience: freelance web developer since June 2023 (small business websites)
 - Languages: Urdu, English
